@@ -1,0 +1,44 @@
+.venv/
+out/
+tools/downloads/
+tools/.gocache/
+tools/.gopath/
+tools/*/build/
+tools/cmake-*/
+tests/fixtures/.cache/
+tests/out/
+__pycache__/
+*.pyc
+.DS_Store
+
+# x_autopost 凭据（如果误放在仓库内）
+tools/x_autopost/*.env
+tools/x_autopost/credentials.env
+tools/dotnet/
+tools/dotnet-tools/
+tools/.dotnet-home/
+tools/7z/
+tests/fixtures/.cache/
+revdec.egg-info/
+bin/
+pytest_cache/
+tools/zig/
+tools/reference/
+
+# 桌面构建产物
+dist/
+build/
+revdec/gui/frontend/node_modules/
+revdec/gui/frontend/static
+revdec/gui/frontend/src-tauri/target/
+revdec/gui/frontend/src-tauri/sidecar/
+revdec/gui/frontend/src-tauri/tools/
+
+# ---- 上传 GitHub 用的忽略规则（工具链/虚拟环境/测试产物体积大，不入库） ----
+tools/
+.venv/
+out/
+tests/out/
+tests/fixtures/bin/
+tests/fixtures/.cache/
+*.bundle

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revdec"
+version = "0.1.0"
+description = "revdec - 强制解码 / force-decode toolkit: route EXE/APP/APK/Mach-O/ELF/.NET through radare2, Ghidra, LIEF, jadx, apktool, UPX and GoReSym into one report"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "revdec" }]
+dependencies = [
+    "lief>=0.14",
+    "capstone>=5",
+    "pefile>=2023.2.7",
+    "pyelftools>=0.30",
+    "macholib>=1.16",
+    "dnfile>=0.15",
+    "androguard>=4.0",
+    "unicorn>=2.0",
+]
+
+[project.optional-dependencies]
+full = ["pyinstaller>=6"]
+
+[project.scripts]
+revdec = "revdec.cli:main"
+
+[tool.setuptools]
+packages = ["revdec", "revdec.backends", "revdec.unpack", "revdec.vm"]
+
+[tool.setuptools.package-data]
+revdec = ["ghidra_scripts/*"]

@@ -1,0 +1,270 @@
+{
+  "generated_at": "2026-11-21T16:29:04+0800",
+  "host": "macOS-27.3-arm64-arm-64bit, 17 GB RAM, 10 CPUs",
+  "python": "/Users/m/Documents/fxby/.venv/bin/python",
+  "revdec": "revdec 0.1.0",
+  "profiles": [
+    "fast",
+    "balanced"
+  ],
+  "targets": [
+    [
+      "wechat_devtools",
+      "/Applications/wechatwebdevtools.app"
+    ],
+    [
+      "chrome",
+      "/Applications/Google Chrome.app"
+    ],
+    [
+      "wechat_mac",
+      "/tmp/wechat_mnt/WeChat.app"
+    ],
+    [
+      "wechat_installer",
+      "/Users/m/Documents/fxby/tools/downloads/WeChatSetup.exe"
+    ]
+  ],
+  "analyze": [
+    {
+      "target": "wechat_devtools",
+      "profile": "fast",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 3.303,
+      "peak_rss_bytes": 385826816,
+      "artifacts_bytes": 12965157,
+      "report": {
+        "format": "bundle",
+        "sections": 7,
+        "imports": 21,
+        "functions": 1,
+        "strings": 150,
+        "children": 2,
+        "findings": 27,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "         12715825839  instructions retired\n          4121352355  cycles elapsed\n           370524832  peak memory footprint"
+    },
+    {
+      "target": "wechat_devtools",
+      "profile": "balanced",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 7.261,
+      "peak_rss_bytes": 392101888,
+      "artifacts_bytes": 30238036,
+      "report": {
+        "format": "bundle",
+        "sections": 204,
+        "imports": 1355,
+        "functions": 334,
+        "strings": 3035,
+        "children": 16,
+        "findings": 112,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "         23012637870  instructions retired\n          7648528889  cycles elapsed\n           376799904  peak memory footprint"
+    },
+    {
+      "target": "chrome",
+      "profile": "fast",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 2.354,
+      "peak_rss_bytes": 96485376,
+      "artifacts_bytes": 176761,
+      "report": {
+        "format": "bundle",
+        "sections": 16,
+        "imports": 7,
+        "functions": 0,
+        "strings": 179,
+        "children": 3,
+        "findings": 34,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "          5035228613  instructions retired\n          1519496258  cycles elapsed\n            80953824  peak memory footprint"
+    },
+    {
+      "target": "chrome",
+      "profile": "balanced",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 37.939,
+      "peak_rss_bytes": 254558208,
+      "artifacts_bytes": 5042417,
+      "report": {
+        "format": "bundle",
+        "sections": 539,
+        "imports": 2591,
+        "functions": 10208,
+        "strings": 3952,
+        "children": 45,
+        "findings": 269,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "         52137126099  instructions retired\n         13926064783  cycles elapsed\n           187515480  peak memory footprint"
+    },
+    {
+      "target": "wechat_mac",
+      "profile": "fast",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 2.363,
+      "peak_rss_bytes": 97239040,
+      "artifacts_bytes": 281410,
+      "report": {
+        "format": "bundle",
+        "sections": 15,
+        "imports": 2,
+        "functions": 0,
+        "strings": 258,
+        "children": 3,
+        "findings": 37,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "          5146915134  instructions retired\n          1515163189  cycles elapsed\n            81740256  peak memory footprint"
+    },
+    {
+      "target": "wechat_mac",
+      "profile": "balanced",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 47.252,
+      "peak_rss_bytes": 703758336,
+      "artifacts_bytes": 11405583,
+      "report": {
+        "format": "bundle",
+        "sections": 781,
+        "imports": 5784,
+        "functions": 32506,
+        "strings": 4043,
+        "children": 45,
+        "findings": 292,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "        264898349793  instructions retired\n         57451844808  cycles elapsed\n           688554992  peak memory footprint"
+    },
+    {
+      "target": "wechat_installer",
+      "profile": "fast",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 62.257,
+      "peak_rss_bytes": 948535296,
+      "artifacts_bytes": 18714031,
+      "report": {
+        "format": "pe",
+        "sections": 51,
+        "imports": 3303,
+        "functions": 18510,
+        "strings": 1246,
+        "children": 10,
+        "findings": 110,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "        451075740983  instructions retired\n         70237931511  cycles elapsed\n           650658824  peak memory footprint"
+    },
+    {
+      "target": "wechat_installer",
+      "profile": "balanced",
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 67.957,
+      "peak_rss_bytes": 949846016,
+      "artifacts_bytes": 19031034,
+      "report": {
+        "format": "pe",
+        "sections": 51,
+        "imports": 3435,
+        "functions": 18510,
+        "strings": 2346,
+        "children": 10,
+        "findings": 110,
+        "errors": 0
+      },
+      "report_present": true,
+      "parse_error": "",
+      "stderr_tail": "        474146604437  instructions retired\n         71103577936  cycles elapsed\n           651936776  peak memory footprint"
+    }
+  ],
+  "scan": [
+    {
+      "target": "wechat_devtools",
+      "profile": "fast",
+      "jobs": 4,
+      "max_files": 80,
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 80.157,
+      "summary_present": true,
+      "discovered": 1557,
+      "analysed": 70,
+      "failed": 0,
+      "skipped": 1487,
+      "cached_hits": 0,
+      "backend_errors": 5,
+      "error_count": 0,
+      "total_bytes": 666592165,
+      "formats": {
+        "macho": 56,
+        "asar": 6,
+        "pe": 3,
+        "gzip": 2,
+        "zip": 1,
+        "elf": 1,
+        "tar": 1
+      },
+      "files_per_sec": 0.873,
+      "mb_per_sec": 8.316,
+      "stderr_tail": "[scan] Contents/Resources/vsextensions/node_modules/tar-stream/headers.js -> tar fn=0 findings=0\n[scan] Contents/Resources/app.asar.unpacked/node_modules/wcc-exec/wcc -> macho fn=575 findings=9\n[scan] Contents/Resources/app.asar.unpacked/node_modules/wcc-exec/wcsc -> macho fn=243 findings=9"
+    },
+    {
+      "target": "wechat_devtools (cached)",
+      "profile": "fast",
+      "jobs": 4,
+      "max_files": 80,
+      "rc": 0,
+      "timed_out": false,
+      "elapsed": 3.801,
+      "summary_present": true,
+      "discovered": 1557,
+      "analysed": 70,
+      "failed": 0,
+      "skipped": 1487,
+      "cached_hits": 70,
+      "backend_errors": 5,
+      "error_count": 0,
+      "total_bytes": 666592165,
+      "formats": {
+        "macho": 56,
+        "asar": 6,
+        "pe": 3,
+        "gzip": 2,
+        "zip": 1,
+        "elf": 1,
+        "tar": 1
+      },
+      "files_per_sec": 18.414,
+      "mb_per_sec": 175.355,
+      "stderr_tail": "[scan] Contents/Resources/app.asar.unpacked/node_modules/skyline-addon/bundle/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf -> asar fn=0 findings=0 (cached)\n[scan] Contents/Resources/vsextensions/ms-azuretools.vscode-docker-1.8.1/dist/node_modules/vscode-codicons/dist/codicon.ttf -> asar fn=0 findings=0 (cached)\n[scan] Contents/Resources/vsextensions/node_modules/tar-stream/headers.js -> tar fn=0 findings=0 (cached)",
+      "label": "cached"
+    }
+  ],
+  "scan_meta": {}
+}

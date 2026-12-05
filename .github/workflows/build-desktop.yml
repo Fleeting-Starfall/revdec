@@ -1,0 +1,68 @@
+name: build-desktop
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-latest
+            bundles: ""
+          - os: windows-latest
+            bundles: "nsis,msi"
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e . pyinstaller
+      - name: Build frontend
+        working-directory: revdec/gui/frontend
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+      - name: Package Python sidecars (posix)
+        if: runner.os != 'Windows'
+        run: |
+          python -m PyInstaller --noconfirm --clean --onedir --name revdec-server \
+            --paths . --add-data "revdec/gui/static:revdec/gui/static" \
+            --hidden-import revdec.gui.jobs packaging/sidecar_entry.py
+          HIDDEN=$(python packaging/gen_hiddenimports.py)
+          python -m PyInstaller --noconfirm --onedir --name revdec-cli \
+            --paths . --collect-submodules revdec --collect-all lief \
+            --hidden-import capstone --hidden-import pefile $HIDDEN packaging/cli_entry.py
+      - name: Package Python sidecars (windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          python -m PyInstaller --noconfirm --clean --onedir --name revdec-server `
+            --paths . --add-data "revdec/gui/static;revdec/gui/static" `
+            --hidden-import revdec.gui.jobs packaging/sidecar_entry.py
+          $Hidden = (python packaging/gen_hiddenimports.py).Trim()
+          python -m PyInstaller --noconfirm --onedir --name revdec-cli `
+            --paths . --collect-submodules revdec --collect-all lief `
+            --hidden-import capstone --hidden-import pefile $Hidden.Split(" ") packaging/cli_entry.py
+      - name: Stage sidecar resources
+        shell: bash
+        run: |
+          rm -rf revdec/gui/frontend/src-tauri/sidecar
+          mkdir -p revdec/gui/frontend/src-tauri/sidecar
+          cp -R dist/revdec-server revdec/gui/frontend/src-tauri/sidecar/revdec-server
+          cp -R dist/revdec-cli revdec/gui/frontend/src-tauri/sidecar/revdec-cli
+      - name: Build Tauri app
+        working-directory: revdec/gui/frontend
+        run: npx tauri build --bundles "${{ matrix.bundles }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revdec-${{ runner.os }}
+          path: |
+            revdec/gui/frontend/src-tauri/target/release/bundle/**
