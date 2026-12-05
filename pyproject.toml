@@ -8,8 +8,9 @@ version = "0.1.0"
 description = "revdec - 强制解码 / force-decode toolkit: route EXE/APP/APK/Mach-O/ELF/.NET through radare2, Ghidra, LIEF, jadx, apktool, UPX and GoReSym into one report"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "revdec" }]
+classifiers = ["License :: OSI Approved :: Apache Software License"]
 dependencies = [
     "lief>=0.14",
     "capstone>=5",

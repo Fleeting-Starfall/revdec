@@ -272,3 +272,11 @@ triage → format → unpack → container → analysis → report
 - PDB 需要 `llvm-pdbutil`（llvm-mingw 自带、Homebrew LLVM 也有）且 `.pdb` 文件在 CodeView 路径或 PE 同目录；.NET 的 portable PDB 不是 MSF 格式，不走这条管线；MSVC C++ 装饰名需要 `llvm-undname`，缺失时保留原名。
 - 仅用于**互操作、安全审计、逆向工程学习**等合法用途；使用者需自行确保对目标
   文件拥有合法分析权限。不执行样本、不联网、不注入。
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the
+full text.
+
+This project orchestrates third-party open-source tools (radare2, Ghidra, LIEF,
+jadx, apktool, UPX, GoReSym, pycdc, ...); each tool keeps its own license.
