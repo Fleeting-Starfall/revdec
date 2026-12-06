@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "identifier": "io.revdec.desktop",
   "build": {
-    "frontendDist": "/Users/m/Documents/fxby/revdec/gui/static"
+    "frontendDist": "../../static"
   },
   "app": {
     "windows": [

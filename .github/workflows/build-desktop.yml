@@ -28,8 +28,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-14
-            asset: macos-arm64
+          - os: macos-latest
+            asset: macos-x86_64
             archive: zip
           - os: ubuntu-22.04
             asset: linux-x86_64
@@ -96,7 +96,7 @@ jobs:
 
   # -------------------------------------------------------------- Desktop ---
   desktop:
-    name: Desktop (macOS dmg lite)
+    name: Desktop (macOS x86_64 dmg lite)
     runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
@@ -140,7 +140,7 @@ jobs:
           APP="revdec/gui/frontend/src-tauri/target/release/bundle/macos/revdec.app"
           codesign --force --deep --sign - "$APP"
           mkdir -p release
-          NAME="revdec-desktop-${ASSET_VERSION}-macos-arm64-lite.dmg"
+          NAME="revdec-desktop-${ASSET_VERSION}-macos-x86_64-lite.dmg"
           rm -f "release/$NAME"
           hdiutil create -volname "revdec" -srcfolder "$APP" -ov -format UDZO "release/$NAME"
           shasum -a 256 "release/$NAME" > "release/${NAME}.sha256"
