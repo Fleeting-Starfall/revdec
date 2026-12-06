@@ -5,4 +5,4 @@ Routes binaries and app containers through best-in-class open-source backends
 and unifies the results into one report.
 """
 
-__version__ = "1.5.0"
+__version__ = "0.1.0"

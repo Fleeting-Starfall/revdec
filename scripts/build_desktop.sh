@@ -7,7 +7,7 @@ NODE_BIN="${NODE_BIN:-$ROOT/tools/node/bin}"
 export PATH="$NODE_BIN:/opt/homebrew/bin:$PATH"
 APP_DIR="$ROOT/revdec/gui/frontend/src-tauri"
 APP="$APP_DIR/target/release/bundle/macos/revdec.app"
-DMG="$APP_DIR/target/release/bundle/dmg/revdec_1.5.0_aarch64.dmg"
+DMG="$APP_DIR/target/release/bundle/dmg/revdec_0.1.0_aarch64.dmg"
 
 echo "[1/6] 构建前端（React → static/）"
 (cd revdec/gui/frontend && npm install --no-audit --no-fund && npm run build)

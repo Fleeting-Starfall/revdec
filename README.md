@@ -89,7 +89,7 @@ cd /Users/m/Documents/fxby
 | **Rust 符号** | `rustfilt` demangle v0（`_RNv...`）与 legacy（`_ZN...17h<hash>E`，去掉 hash），符号与同地址函数一起去马赛克 |
 | **任意文件** | 字符串分类（URL/路径/注册表/IPC/API…）、熵分析、加固特征、嵌入载荷定位 |
 
-## 桌面应用（v1.5，macOS .app / Windows .exe，Tauri 打包，不用 Electron）
+## 桌面应用（v0.1，macOS .app / Windows .exe，Tauri 打包，不用 Electron）
 
 ```bash
 ./scripts/build_desktop.sh        # macOS → bundle/macos/revdec.app + .dmg

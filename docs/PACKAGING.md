@@ -22,7 +22,7 @@ revdec.app / revdec.exe（Tauri 2，Rust 壳，系统 WebView：macOS WKWebView 
 | 产物 | 体积 |
 |---|---:|
 | `revdec.app`（应用本体 + 引擎 + 完整工具链） | 约 2.0 GB |
-| `revdec_1.5.0_aarch64.dmg`（安装镜像） | 1.2 GB |
+| `revdec_0.1.0_aarch64.dmg`（安装镜像） | 1.2 GB |
 | 其中：Rust 壳 + 系统 WebView | < 15 MB |
 | 其中：Python 分析引擎（两个 sidecar） | 117 MB |
 | 其中：完整分析工具链（radare2/Ghidra+JDK25/jadx/apktool/UPX/7z/.NET） | 1.9 GB |
@@ -37,7 +37,7 @@ revdec.app / revdec.exe（Tauri 2，Rust 壳，系统 WebView：macOS WKWebView 
 ./scripts/build_desktop.sh
 # 产物：
 # revdec/gui/frontend/src-tauri/target/release/bundle/macos/revdec.app
-# revdec/gui/frontend/src-tauri/target/release/bundle/dmg/revdec_1.5.0_*.dmg
+# revdec/gui/frontend/src-tauri/target/release/bundle/dmg/revdec_0.1.0_*.dmg
 ```
 
 脚本依次：构建 React 前端 → PyInstaller 打包两个 sidecar → 布置资源 → `tauri build`。
@@ -48,8 +48,8 @@ revdec.app / revdec.exe（Tauri 2，Rust 壳，系统 WebView：macOS WKWebView 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\build_windows.ps1
 # 产物：
-# src-tauri\target\release\bundle\nsis\revdec_1.5.0_x64-setup.exe
-# src-tauri\target\release\bundle\msi\revdec_1.5.0_x64_en-US.msi
+# src-tauri\target\release\bundle\nsis\revdec_0.1.0_x64-setup.exe
+# src-tauri\target\release\bundle\msi\revdec_0.1.0_x64_en-US.msi
 ```
 
 依赖：Python 3.12、Node.js 20+、Rust stable、WebView2 运行时（Win10/11 一般自带）。
