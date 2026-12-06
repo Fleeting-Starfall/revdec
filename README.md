@@ -1,5 +1,10 @@
 # revdec — 强制解码 / force-decode toolkit
 
+[![Release](https://img.shields.io/github/v/release/Fleeting-Starfall/revdec?display_name=tag&sort=semver)](https://github.com/Fleeting-Starfall/revdec/releases)
+[![License](https://img.shields.io/github/license/Fleeting-Starfall/revdec)](LICENSE)
+[![build-release](https://github.com/Fleeting-Starfall/revdec/actions/workflows/build-desktop.yml/badge.svg)](https://github.com/Fleeting-Starfall/revdec/actions/workflows/build-desktop.yml)
+[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue)](#)
+
 把一个 EXE / APP / APK / Mach-O / ELF / .NET / JAR / PyInstaller 包 / Electron asar /
 安装包 / 加壳文件丢进来，revdec 自动完成 **识别 → 脱壳 → 拆解 → 解析 → 反汇编 →
 反编译源码 → 提取资源 → 生成报告**，输出 Markdown 报告 + 结构化 JSON + 全部落盘产物。
