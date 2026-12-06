@@ -28,7 +28,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-latest
+          - os: macos-13
             asset: macos-x86_64
             archive: zip
           - os: ubuntu-22.04
