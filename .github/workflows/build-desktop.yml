@@ -97,7 +97,7 @@ jobs:
   # -------------------------------------------------------------- Desktop ---
   desktop:
     name: Desktop (macOS x86_64 dmg lite)
-    runs-on: macos-14
+    runs-on: macos-13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
