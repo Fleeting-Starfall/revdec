@@ -1,7 +1,7 @@
 # revdec — 强制解码 / force-decode toolkit
 
 [![Release](https://img.shields.io/github/v/release/Fleeting-Starfall/revdec?display_name=tag&sort=semver)](https://github.com/Fleeting-Starfall/revdec/releases)
-[![License](https://img.shields.io/github/license/Fleeting-Starfall/revdec)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![build-release](https://github.com/Fleeting-Starfall/revdec/actions/workflows/build-desktop.yml/badge.svg)](https://github.com/Fleeting-Starfall/revdec/actions/workflows/build-desktop.yml)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue)](#)
 
@@ -280,8 +280,8 @@ triage → format → unpack → container → analysis → report
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the
-full text.
+Licensed under the MIT + No Capture License (MITNC-1.1), a source-available
+license. See [LICENSE](LICENSE) for the full text.
 
 This project orchestrates third-party open-source tools (radare2, Ghidra, LIEF,
 jadx, apktool, UPX, GoReSym, pycdc, ...); each tool keeps its own license.
